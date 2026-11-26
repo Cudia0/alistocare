@@ -1,0 +1,9 @@
+{
+  "wait_dist": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig1_wait_distribution.png",
+  "wait_dept": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig2_wait_department.png",
+  "wait_hour": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig3_wait_hour.png",
+  "volume_dow": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig4_volume_weekday.png",
+  "wait_admission": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig5_wait_admission.png",
+  "satisfaction": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig6_satisfaction.png",
+  "age_wait": "/home/zaraki/alistocare/05_Documentation-BusinessReport/assets/fig7_age_wait.png"
+}
