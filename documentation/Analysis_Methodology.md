@@ -117,11 +117,11 @@ Based on wait time patterns:
 - **Neurology and Physiotherapy** departments show longest waits — candidates for AlistoCare pilot
 - **~59.3% of patients wait >30 minutes** — significant queue management opportunity
 
-These are planning considerations based on observed patterns, not final recommendations. Final recommendations must be written after all analysis is complete and peer-reviewed.
+These are planning considerations based on observed patterns. The final recommendations are presented in the completed business report (`05_Documentation-BusinessReport/`).
 
-## 8. Dashboard Plan
+## 8. Dashboard (Completed)
 
-The dashboard will include:
+The interactive dashboard in `04_Dashboard/` (`index.html`, `style.css`, `app.js`) includes:
 
 1. **KPI cards:** Total encounters, average wait time, median wait time, admission rate, % waits >30 min
 2. **Trend chart:** Daily/monthly patient volume
@@ -130,7 +130,7 @@ The dashboard will include:
 5. **Pie/donut chart:** Wait time category distribution
 6. **Filters:** Date range, department, day of week, admission flag
 
-Each visual answers a business question. A "How to use this dashboard" note will be included.
+Each visual answers a business question. The dashboard is live at https://alistocare.onrender.com/ and also runs locally by opening `04_Dashboard/index.html` and selecting `healthcare_analytics_cleaned.csv`.
 
 ## 9. Limitations
 

@@ -96,13 +96,15 @@ Both `AlistoCare_Analysis.py` and `AlistoCare.ipynb` are Google Colab compatible
 
 None. The real dataset has been acquired, validated, anonymized, and analyzed. All analysis files are complete with real data.
 
-## 8. Next Steps for Final Project
+## 8. Project Completion
 
-1. Build the interactive dashboard (Excel/Power BI) from `healthcare_analytics_cleaned.csv`
-2. Generate the final DOCX business report (10–15 pages) using real findings
-3. Create the PPTX management presentation (10–15 slides)
-4. Complete member contribution statements and AI use disclosure
-5. Export report to PDF and submit per naming convention: `BUSANALY_<Section>_<GroupName>_<Deliverable>`
+All final-project deliverables are complete:
+
+1. ✅ Interactive dashboard built from `healthcare_analytics_cleaned.csv` — `04_Dashboard/` (live at https://alistocare.onrender.com/)
+2. ✅ Final DOCX business report generated from real findings — `05_Documentation-BusinessReport/Grp5_AlistoCare.docx` (PDF export alongside)
+3. ✅ Management presentation created — `06_Presentation_PeerReviewReports/Grp5_AlistoCare.pptx` (PDF export alongside)
+4. ✅ Peer review results reports — `06_Presentation_PeerReviewReports/Grp5_PR_Results_AlistoCare.docx` / `.pdf`
+5. ✅ Reports exported to PDF per naming convention: `BUSANALY_<Section>_<GroupName>_<Deliverable>`
 
 ## Related Documentation
 

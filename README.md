@@ -1,8 +1,15 @@
-# AlistoCare: Health Center Queue Companion
+<p align="center">
+  <img src="04_Dashboard/alistoCare-logo.svg" width="220" alt="AlistoCare logo">
+</p>
+
+# AlistoCare
+
+**Health Center Queue Companion — Patient Flow and Wait Time Analytics**
 
 **BUSANALY: Business Analytics — Final Project**  
 **Group:** AlistoCare Analytics Team  
-**Status:** All deliverables complete  
+**Status:** ✅ Completed — all deliverables finished  
+**Live dashboard:** https://alistocare.onrender.com/  
 **Repository:** https://github.com/Cudia0/alistocare
 
 ---
@@ -35,11 +42,15 @@ AlistoCare is a proposed digital queue management system for community health ce
 
 ```
 alistocare/
+├── 01_GroupRegistration/        BUSANALY group registration (PDF)
 ├── 02_ProjectProposal/          Project proposal documents
 ├── 03_Analysis Files/           Analysis deliverables (BUSANALY Deliverable #4)
 ├── 04_Dashboard/                Interactive HTML dashboard (HTML/CSS/JS)
+├── 05_Documentation-BusinessReport/  Final business report (DOCX + PDF)
+├── 06_Presentation_PeerReviewReports/ Management presentation + peer review results
 ├── data/                        Source datasets
 ├── documentation/               Methodology, data dictionary, QA reports
+├── guide_files/                 BUSANALY guidelines and sample report
 └── penpot_files/                Penpot design files (alistocare.penpot)
 ```
 
@@ -66,6 +77,16 @@ All Markdown files in this project are cross-linked below for easy navigation:
 - [Dashboard HTML](04_Dashboard/index.html) — Interactive HTML dashboard with KPI cards and charts
 - [Dashboard CSS](04_Dashboard/style.css) — Stylesheet
 - [Dashboard JS](04_Dashboard/app.js) — Chart rendering and interactivity
+- Live version: https://alistocare.onrender.com/
+
+### 📄 05_Documentation-BusinessReport (Business Report)
+- [Grp5_AlistoCare.docx](05_Documentation-BusinessReport/Grp5_AlistoCare.docx) — Final business report
+- [Grp5_AlistoCare.pdf](05_Documentation-BusinessReport/Grp5_AlistoCare.pdf) — PDF export
+
+### 🎤 06_Presentation_PeerReviewReports (Presentation + Peer Review)
+- [Grp5_AlistoCare.pptx](06_Presentation_PeerReviewReports/Grp5_AlistoCare.pptx) — Management presentation
+- [Grp5_AlistoCare.pdf](06_Presentation_PeerReviewReports/Grp5_AlistoCare.pdf) — PDF export
+- [Grp5_PR_Results_AlistoCare.pdf](06_Presentation_PeerReviewReports/Grp5_PR_Results_AlistoCare.pdf) — Peer review results
 
 ### 🎨 Penpot Design Files
 - [alistocare.penpot](penpot_files/alistocare.penpot) — Penpot design file for the dashboard UI
@@ -78,15 +99,18 @@ All Markdown files in this project are cross-linked below for easy navigation:
 
 ## BUSANALY Deliverables Status
 
+✅ **All deliverables completed.**
+
 | Deliverable | Due | Status |
 |-------------|-----|--------|
 | Group Registration | Oct 22, 2026 | ✅ Completed |
 | Project Proposal | Oct 22, 2026 | ✅ Completed |
-| Progress Check | Oct 27, 2026 | ⏳ Pending |
+| Progress Check | Oct 27, 2026 | ✅ Completed |
 | Analysis Files | Nov 3, 2026 | ✅ Completed (Colab tested) |
-| Dashboard | Nov 10, 2026 | ✅ Completed (HTML/CSS/JS + Penpot design) |
-| Business Report | TBD | ⏳ Pending |
-| Management Presentation | TBD | ⏳ Pending |
+| Dashboard | Nov 10, 2026 | ✅ Completed (HTML/CSS/JS + Penpot design, live at https://alistocare.onrender.com/) |
+| Business Report | — | ✅ Completed (`05_Documentation-BusinessReport/Grp5_AlistoCare.docx` + PDF) |
+| Management Presentation | — | ✅ Completed (`06_Presentation_PeerReviewReports/Grp5_AlistoCare.pptx` + PDF) |
+| Peer Review Reports | — | ✅ Completed (`06_Presentation_PeerReviewReports/Grp5_PR_Results_AlistoCare.docx` + PDF) |
 
 ## Code Compatibility
 
@@ -112,15 +136,20 @@ All Markdown files in this project are cross-linked below for easy navigation:
 
 ---
 
-## Next Steps
+## Project Completion
 
-1. Build the interactive dashboard (Excel/Power BI) from `healthcare_analytics_cleaned.csv`
-2. Generate the final DOCX business report (10–15 pages) using real findings
-3. Create the PPTX management presentation (10–15 slides)
-4. Complete member contribution statements and AI use disclosure
-5. Export report to PDF and submit per naming convention: `BUSANALY_<Section>_<GroupName>_<Deliverable>`
+All BUSANALY final-project deliverables are finished:
+
+1. ✅ Group registration — `01_GroupRegistration/BUSANALY_Group-Registration.pdf`
+2. ✅ Project proposal — `02_ProjectProposal/` (Markdown + PDF)
+3. ✅ Analysis files — `03_Analysis Files/` (transform, analysis script + notebook, workbooks; Colab tested)
+4. ✅ Interactive dashboard — `04_Dashboard/` (HTML/CSS/JS, live at https://alistocare.onrender.com/)
+5. ✅ Business report — `05_Documentation-BusinessReport/Grp5_AlistoCare.docx` + PDF export
+6. ✅ Management presentation — `06_Presentation_PeerReviewReports/Grp5_AlistoCare.pptx` + PDF export
+7. ✅ Peer review results — `06_Presentation_PeerReviewReports/Grp5_PR_Results_AlistoCare.docx` + PDF export
+8. ✅ Reports exported to PDF per naming convention: `BUSANALY_<Section>_<GroupName>_<Deliverable>`
 
 ---
 
 **Maintained by:** AlistoCare Analytics Team  
-**Last updated:** November 12, 2026
+**Last updated:** December 13, 2026
